@@ -6,9 +6,9 @@ upstream:
   repo: plugin87/ux-ui-agent-skills
   url: https://github.com/plugin87/ux-ui-agent-skills
   branch: main
-  synced_commit: f2e2f7fcc5cb9d99bbd8ec5e0d75cebb98e21e7e
-  synced_at: 2026-09-30
-  version: 2.8.0
+  synced_commit: 14f8d44d98e3a5e1c430c395fae7bd4ef6f61457
+  synced_at: 2026-10-07
+  version: 2.9.4
 
 license:
   type: MIT
@@ -17,11 +17,11 @@ license:
 
 tracked_files:
   - path: .claude/skills/data-dashboard/SKILL.md
-    sha: 1e56f1aaa2d67d05c7992f8cbd262ba4164f3134
+    sha: 0c5d6dedbf840d1289bc80df1d149244f78268c8
   - path: package.json
-    sha: da1bf7d9fecbb390d8beb72ab124763dd823c5d9
+    sha: c596baff7ccc80cf8f550d8dd971c1cf6edc63f6
   - path: CLAUDE.md
-    sha: da5e48d0e32d1f4f3801fcd11a6acfe2993ecf11
+    sha: 29b293af75fb573df34c77f019fd43ecd6b1f2b1
   - path: LICENSE
     sha: 4803b932d79c14a86e3b639e4d59bf1326e57dfc
 
