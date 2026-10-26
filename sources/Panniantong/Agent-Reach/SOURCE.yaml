@@ -1,0 +1,30 @@
+upstream:
+  repo: Panniantong/Agent-Reach
+  branch: main
+  reviewed_commit: 14c213405669414492bda0f8d52cc6531d062c45
+  reviewed_at: 2026-10-26
+  declared_version: 1.6.0
+  latest_release_observed: v1.6.0
+  skill_path: agent_reach/skill/SKILL.md
+mode: pointer
+category: research/internet-access
+license: MIT
+use_policy: evaluated-on-demand-no-global-deployment
+adapted_in: null
+sha256:
+  skill_template: 86f6bd3d377f30ec553e8fdac801fc41fe3eda3e0a9a2aa7690d5adb30e8ad7e
+  pyproject: 064c3f5e56945ed759d9fed46d690ac80698d2e5d1d8b0c59fe61eb4ffb6fc76
+  license: e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402
+  reviewed_source_archive: 1b6d725a0dfc18be10483abd018427c327c537478c51d0fd0ac531e3fe6c433b
+review_scope:
+  - skill template and references
+  - CLI and default-channel source
+  - dependency and installation management
+  - browser/session/credential handling
+  - selected Windows anonymous live research
+notes:
+  - Upstream source was not modified; no personal adapted Skill was created.
+  - Isolated evaluation only; setup/add/login/update and automatic Skill linking were not run.
+  - Bilibili session reuse was explicitly blocked in isolated evaluation state.
+  - SkillSpector and Cisco scanner unavailable; manual review only.
+  - Do not synchronize sessions, tokens, browser profiles, runtime state, tools, or virtual environments.

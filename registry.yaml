@@ -1,5 +1,5 @@
 version: 1
-last_updated: 2026-09-30
+last_updated: 2026-10-26
 
 sources:
   - id: peterjohannmedina/codex-model-routing
@@ -198,3 +198,15 @@ sources:
     synced_commit: 798db0a3ee4429ac8ed6bc5f4a59b6d45e7a914d
     license_status: MIT
     use_policy: research-selective-adaptation
+
+  - id: Panniantong/Agent-Reach
+    category: research/internet-access
+    mode: pointer
+    path: sources/Panniantong/Agent-Reach
+    upstream_repo: Panniantong/Agent-Reach
+    upstream_branch: main
+    upstream_path: agent_reach/skill/SKILL.md
+    reviewed_release: v1.6.0
+    reviewed_commit: 14c213405669414492bda0f8d52cc6531d062c45
+    license_status: MIT
+    use_policy: evaluated-on-demand-no-global-deployment
