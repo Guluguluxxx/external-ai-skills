@@ -1,5 +1,5 @@
 version: 1
-last_updated: 2026-10-26
+last_updated: 2026-11-16
 
 sources:
   - id: peterjohannmedina/codex-model-routing
@@ -210,3 +210,18 @@ sources:
     reviewed_commit: 14c213405669414492bda0f8d52cc6531d062c45
     license_status: MIT
     use_policy: evaluated-on-demand-no-global-deployment
+
+  - id: EL4CTEO/blender-skills
+    category: 3d/blender
+    mode: mirror
+    path: sources/EL4CTEO/blender-skills
+    upstream_repo: EL4CTEO/blender-skills
+    upstream_branch: main
+    reviewed_release: v1.3.1
+    synced_commit: b1b21dfb73bc40b874ebf2aa12645931bfed3523
+    license_status: MIT
+    selected_skills:
+      - blender-core
+      - blender-hardsurface-modeling
+      - blender-asset-qa
+    use_policy: adapted

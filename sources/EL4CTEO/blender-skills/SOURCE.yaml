@@ -1,0 +1,76 @@
+id: EL4CTEO/blender-skills
+mode: mirror
+
+upstream:
+  repo: EL4CTEO/blender-skills
+  url: https://github.com/EL4CTEO/blender-skills
+  branch: main
+  reviewed_release: v1.3.1
+  synced_commit: b1b21dfb73bc40b874ebf2aa12645931bfed3523
+  synced_at: 2026-11-16
+
+license:
+  type: MIT
+  file: upstream/LICENSE
+  redistribution: permitted
+  license_sha: 3f709c423026e30972b83813fc8a58a71495abf0
+
+selected_skills:
+  - name: blender-core
+    upstream_path: skills/blender-core
+    use_policy: adapted
+    files:
+      - path: SKILL.md
+        sha: 2cc902160a756a32548d14b54aa7497a028a865c
+      - path: references/api-changes-5x.md
+        sha: 98c7b0022d0f2d762c1a201ac336862493a98869
+      - path: references/bpy-patterns.md
+        sha: 9d5489d7af74513297a419ec82b86c48267d48eb
+      - path: scripts/_bpyx.py
+        sha: 201c7fc7ac3706e46f79ec69a0f41372882e92a3
+      - path: scripts/env_report.py
+        sha: 36a95d3b9083ed3458af0b67b95f1906764aa322
+      - path: scripts/run_in_blender.py
+        sha: 6c4036ff1be01f009cd7eb062292baf09b0b0c09
+  - name: blender-hardsurface-modeling
+    upstream_path: skills/blender-hardsurface-modeling
+    use_policy: adapted
+    files:
+      - path: SKILL.md
+        sha: 445541101146700d09821a1af3169386e9042e0c
+      - path: scripts/_bpyx.py
+        sha: 201c7fc7ac3706e46f79ec69a0f41372882e92a3
+      - path: scripts/apply_stack.py
+        sha: 878c6c4c960fa7b9ca69e861e8e2b114817ff270
+  - name: blender-asset-qa
+    upstream_path: skills/blender-asset-qa
+    use_policy: adapted
+    files:
+      - path: SKILL.md
+        sha: 992ea8ed5b14a9de27841ee9f6bde5f890aafc15
+      - path: scripts/_bpyx.py
+        sha: 201c7fc7ac3706e46f79ec69a0f41372882e92a3
+      - path: scripts/qa_check.py
+        sha: d0fe3e08c37e20fc3412c9889320128ddf6bac2b
+      - path: scripts/review_shots.py
+        sha: c51a413062aa0bb7c7adc5675a3ea2021ed1c569
+
+review:
+  conclusion: adapted
+  notes:
+    - The selected upstream Skill manifests declare version 1.2.0.
+    - Upstream documents Blender 5.2+ and optional Blender MCP.
+    - Reviewed the selected scripts manually. SkillSpector was unavailable.
+    - The upstream Windows installer can delete existing target directories and is outside deployment.
+
+sync_policy:
+  preserve_upstream_bytes: true
+  review_diff_before_sync: true
+
+personal_integration:
+  adapted_in:
+    repo: Guluguluxxx/my-ai-skills
+    paths:
+      - skills/adapted/blender-core
+      - skills/adapted/blender-hardsurface-modeling
+      - skills/adapted/blender-asset-qa
