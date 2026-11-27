@@ -6,6 +6,10 @@
 - Mode: `mirror`
 - Selected: `obsidian-markdown`, `obsidian-cli`
 
+## Canonical mirror
+
+Only `upstream/obsidian-markdown/` and `upstream/obsidian-cli/` are maintained. The root `SOURCE.yaml` is the sole adoption/metadata record; the CLI mirror is review material, not an install target. Duplicate `upstream/skills/` and per-Skill `*/upstream/` copies and contradictory child metadata were retired on 2026-11-27 after blob identity verification. The original upstream commit, root license and ordinary Git history remain intact. Existing installed copies are not changed by this cleanup.
+
 ## Adoption
 
 - `obsidian-markdown` → **direct**

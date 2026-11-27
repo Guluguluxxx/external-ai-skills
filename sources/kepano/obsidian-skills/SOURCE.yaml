@@ -1,5 +1,6 @@
 id: kepano/obsidian-skills
 mode: mirror
+canonical_mirror: upstream/
 
 upstream:
   repo: kepano/obsidian-skills
