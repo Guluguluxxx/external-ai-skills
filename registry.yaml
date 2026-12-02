@@ -1,5 +1,5 @@
 version: 1
-last_updated: 2026-11-16
+last_updated: 2026-12-02
 
 sources:
   - id: peterjohannmedina/codex-model-routing
@@ -43,7 +43,7 @@ sources:
     path: sources/plugin87/ux-ui-agent-skills
     upstream_repo: plugin87/ux-ui-agent-skills
     upstream_branch: main
-    synced_commit: f2e2f7fcc5cb9d99bbd8ec5e0d75cebb98e21e7e
+    synced_commit: 14f8d44d98e3a5e1c430c395fae7bd4ef6f61457
     license_status: MIT
     use_policy: adapted
 
